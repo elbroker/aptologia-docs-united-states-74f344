@@ -1,0 +1,14 @@
+# 48 Homes for Rent in ZIP 29527 (Conway area) (from $1,117)
+
+> 48 rentals in ZIP 29527 (Conway area), from $1,117. Median rent $1,773/month. Photos, beds, size and price, updated daily.
+
+## What the data shows
+
+1. 48 rentals in ZIP 29527 (Conway area), from $1,117. Median rent $1,773/month. Photos, beds, size and price, updated daily.
+2. How much does it cost to rent in ZIP 29527 (Conway area)? There are 48 apartments in ZIP 29527 (Conway area) for rent today, houses included. The median rent is $1,773 per month; 8 in 10 are between $1,149 and $2,163. Per sq ft: $1.39.
+3. How many rentals are there in ZIP 29527 (Conway area)? 48 active listings as of December 18, 2026, without duplicates.
+4. How much does it cost by number of bedrooms in ZIP 29527 (Conway area)? 2 bedrooms: $1,149/mo (17); 3 bedrooms: $1,825/mo (26).
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/conway-sc/29527](https://www.aptologia.com/us/rent/conway-sc/29527)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
